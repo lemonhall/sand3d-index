@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+raw/
+downloads/
+sand3d-downloads/
+tmp/
+*.part
+*.db-journal
+*.db-wal
+*.db-shm

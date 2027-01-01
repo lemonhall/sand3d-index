@@ -1,0 +1,465 @@
+{
+  "name": "sand3d offline index",
+  "generated_at": "2027-01-01T04:57:14+00:00",
+  "source": "https://github.com/Sandflow-ai/sand3d + Hugging Face Sandflow/sand3d-* datasets",
+  "totals": {
+    "objects": 116151,
+    "articulated": 10473,
+    "joints": 38407,
+    "usda_bytes": 392598690740
+  },
+  "by_dataset": [
+    {
+      "dataset": "sand3d-articraft",
+      "objects": 9209,
+      "articulated": 9139,
+      "usda_bytes": 8171971783,
+      "joints": 33444
+    },
+    {
+      "dataset": "sand3d-automate",
+      "objects": 3169,
+      "articulated": 869,
+      "usda_bytes": 1193263146,
+      "joints": 2121
+    },
+    {
+      "dataset": "sand3d-cad",
+      "objects": 24495,
+      "articulated": 0,
+      "usda_bytes": 3295696758,
+      "joints": 0
+    },
+    {
+      "dataset": "sand3d-nature",
+      "objects": 10057,
+      "articulated": 17,
+      "usda_bytes": 194376927715,
+      "joints": 18
+    },
+    {
+      "dataset": "sand3d-objaverse",
+      "objects": 66887,
+      "articulated": 14,
+      "usda_bytes": 180940607005,
+      "joints": 57
+    },
+    {
+      "dataset": "sand3d-simready",
+      "objects": 2334,
+      "articulated": 434,
+      "usda_bytes": 4620224333,
+      "joints": 2767
+    }
+  ],
+  "source_licenses": {
+    "CC-BY-4.0": 85547,
+    "Apache-2.0": 16766,
+    "(none)": 10057,
+    "CC0-1.0": 3781
+  },
+  "families_top": [
+    {
+      "family": "container",
+      "count": 4404
+    },
+    {
+      "family": "furniture",
+      "count": 4338
+    },
+    {
+      "family": "hand tool",
+      "count": 4319
+    },
+    {
+      "family": "tableware",
+      "count": 4315
+    },
+    {
+      "family": "machine or industrial",
+      "count": 4291
+    },
+    {
+      "family": "vehicle",
+      "count": 4290
+    },
+    {
+      "family": "electronics",
+      "count": 4191
+    },
+    {
+      "family": "architectural element",
+      "count": 4079
+    },
+    {
+      "family": "lighting",
+      "count": 4077
+    },
+    {
+      "family": "building",
+      "count": 2863
+    },
+    {
+      "family": "weapon or armour",
+      "count": 2840
+    },
+    {
+      "family": "aircraft or spacecraft",
+      "count": 2819
+    },
+    {
+      "family": "food and drink",
+      "count": 2773
+    },
+    {
+      "family": "packaging",
+      "count": 2650
+    },
+    {
+      "family": "fastener or hardware",
+      "count": 2157
+    },
+    {
+      "family": "toy or game",
+      "count": 1741
+    },
+    {
+      "family": "garden or outdoor",
+      "count": 1722
+    },
+    {
+      "family": "medical or personal care",
+      "count": 1681
+    },
+    {
+      "family": "watercraft",
+      "count": 1635
+    },
+    {
+      "family": "stationery",
+      "count": 1380
+    },
+    {
+      "family": "sports equipment",
+      "count": 1227
+    },
+    {
+      "family": "musical instrument",
+      "count": 1196
+    },
+    {
+      "family": "home appliance",
+      "count": 1019
+    },
+    {
+      "family": "cookware",
+      "count": 884
+    },
+    {
+      "family": "measuring instrument",
+      "count": 790
+    },
+    {
+      "family": "bathroom fixture",
+      "count": 690
+    },
+    {
+      "family": "kitchen appliance",
+      "count": 481
+    },
+    {
+      "family": "animal gear",
+      "count": 250
+    },
+    {
+      "family": "power tool",
+      "count": 203
+    },
+    {
+      "family": "4",
+      "count": 202
+    },
+    {
+      "family": "31",
+      "count": 201
+    },
+    {
+      "family": "76",
+      "count": 201
+    },
+    {
+      "family": "112",
+      "count": 198
+    },
+    {
+      "family": "109",
+      "count": 197
+    },
+    {
+      "family": "7",
+      "count": 196
+    },
+    {
+      "family": "91",
+      "count": 195
+    },
+    {
+      "family": "73",
+      "count": 194
+    },
+    {
+      "family": "40",
+      "count": 193
+    },
+    {
+      "family": "61",
+      "count": 191
+    },
+    {
+      "family": "118",
+      "count": 190
+    }
+  ],
+  "db_bytes": 89341952,
+  "fts_rows": 116151,
+  "datasets": {
+    "sand3d-objaverse": {
+      "lastModified": "2026-11-05T06:47:05.000Z",
+      "usedStorage": 182607290527,
+      "configs": {
+        "default": {
+          "train": [
+            {
+              "path": "sand3d-objaverse/default/train/00.parquet",
+              "bytes": 119353516,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/0.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/01.parquet",
+              "bytes": 120238739,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/1.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/02.parquet",
+              "bytes": 119794857,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/2.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/03.parquet",
+              "bytes": 120400273,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/3.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/04.parquet",
+              "bytes": 120945988,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/4.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/05.parquet",
+              "bytes": 121341592,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/5.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/06.parquet",
+              "bytes": 120075496,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/6.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/07.parquet",
+              "bytes": 120664263,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/7.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/08.parquet",
+              "bytes": 121683200,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/8.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/09.parquet",
+              "bytes": 121869564,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/9.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/10.parquet",
+              "bytes": 121175357,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/10.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/11.parquet",
+              "bytes": 120338534,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/11.parquet"
+            },
+            {
+              "path": "sand3d-objaverse/default/train/12.parquet",
+              "bytes": 114298366,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/train/12.parquet"
+            }
+          ],
+          "validation": [
+            {
+              "path": "sand3d-objaverse/default/validation/00.parquet",
+              "bytes": 50770684,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-objaverse/parquet/default/validation/0.parquet"
+            }
+          ]
+        }
+      }
+    },
+    "sand3d-cad": {
+      "lastModified": "2026-11-04T21:06:06.000Z",
+      "usedStorage": 3502657714,
+      "configs": {
+        "default": {
+          "train": [
+            {
+              "path": "sand3d-cad/default/train/00.parquet",
+              "bytes": 46985626,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-cad/parquet/default/train/0.parquet"
+            },
+            {
+              "path": "sand3d-cad/default/train/01.parquet",
+              "bytes": 46837452,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-cad/parquet/default/train/1.parquet"
+            },
+            {
+              "path": "sand3d-cad/default/train/02.parquet",
+              "bytes": 46659228,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-cad/parquet/default/train/2.parquet"
+            },
+            {
+              "path": "sand3d-cad/default/train/03.parquet",
+              "bytes": 34495151,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-cad/parquet/default/train/3.parquet"
+            },
+            {
+              "path": "sand3d-cad/default/train/04.parquet",
+              "bytes": 21835646,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-cad/parquet/default/train/4.parquet"
+            }
+          ],
+          "validation": [
+            {
+              "path": "sand3d-cad/default/validation/00.parquet",
+              "bytes": 9379049,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-cad/parquet/default/validation/0.parquet"
+            }
+          ]
+        }
+      }
+    },
+    "sand3d-articraft": {
+      "lastModified": "2026-11-04T21:06:08.000Z",
+      "usedStorage": 8310127351,
+      "configs": {
+        "default": {
+          "train": [
+            {
+              "path": "sand3d-articraft/default/train/00.parquet",
+              "bytes": 75163313,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-articraft/parquet/default/train/0.parquet"
+            },
+            {
+              "path": "sand3d-articraft/default/train/01.parquet",
+              "bytes": 56663053,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-articraft/parquet/default/train/1.parquet"
+            }
+          ],
+          "validation": [
+            {
+              "path": "sand3d-articraft/default/validation/00.parquet",
+              "bytes": 5066394,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-articraft/parquet/default/validation/0.parquet"
+            }
+          ]
+        }
+      }
+    },
+    "sand3d-simready": {
+      "lastModified": "2026-11-04T21:06:10.000Z",
+      "usedStorage": 4678360667,
+      "configs": {
+        "default": {
+          "train": [
+            {
+              "path": "sand3d-simready/default/train/00.parquet",
+              "bytes": 54171747,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-simready/parquet/default/train/0.parquet"
+            }
+          ],
+          "validation": [
+            {
+              "path": "sand3d-simready/default/validation/00.parquet",
+              "bytes": 2880904,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-simready/parquet/default/validation/0.parquet"
+            }
+          ]
+        }
+      }
+    },
+    "sand3d-automate": {
+      "lastModified": "2026-11-04T21:06:12.000Z",
+      "usedStorage": 1230185938,
+      "configs": {
+        "default": {
+          "train": [
+            {
+              "path": "sand3d-automate/default/train/00.parquet",
+              "bytes": 10289998,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-automate/parquet/default/train/0.parquet"
+            }
+          ],
+          "validation": [
+            {
+              "path": "sand3d-automate/default/validation/00.parquet",
+              "bytes": 1161867,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-automate/parquet/default/validation/0.parquet"
+            }
+          ]
+        },
+        "parts": {
+          "train": [
+            {
+              "path": "sand3d-automate/parts/train/00.parquet",
+              "bytes": 21756597,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-automate/parquet/parts/train/0.parquet"
+            }
+          ],
+          "validation": [
+            {
+              "path": "sand3d-automate/parts/validation/00.parquet",
+              "bytes": 2927787,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-automate/parquet/parts/validation/0.parquet"
+            }
+          ]
+        }
+      }
+    },
+    "sand3d-nature": {
+      "lastModified": "2026-11-24T09:14:16.000Z",
+      "usedStorage": 177602752815,
+      "configs": {
+        "default": {
+          "train": [
+            {
+              "path": "sand3d-nature/default/train/00.parquet",
+              "bytes": 379699906,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-nature/parquet/default/train/0.parquet"
+            },
+            {
+              "path": "sand3d-nature/default/train/01.parquet",
+              "bytes": 346945671,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-nature/parquet/default/train/1.parquet"
+            }
+          ],
+          "validation": [
+            {
+              "path": "sand3d-nature/default/validation/00.parquet",
+              "bytes": 41399872,
+              "url": "https://huggingface.co/api/datasets/Sandflow/sand3d-nature/parquet/default/validation/0.parquet"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
