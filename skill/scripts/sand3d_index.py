@@ -263,8 +263,9 @@ def cmd_show(args: argparse.Namespace) -> int:
         print(f"attribution: {r['attribution']}")
     print(f"usda_url: {usda_url(r['dataset'], r['usda_path'])}")
     print(f"hf_dataset: {hf_dataset_url(r['dataset'])}")
-    print(f"get:    python skill/scripts/sand3d_index.py get {r['id']} --dest sand3d-downloads")
-    print(f"program: python skill/scripts/sand3d_index.py program {r['id']} --dest sand3d-downloads")
+    cmd = f"python {sys.argv[0]}"
+    print(f"get:     {cmd} get {r['id']} --dest sand3d-downloads")
+    print(f"program: {cmd} program {r['id']} --dest sand3d-downloads")
     return 0
 
 
